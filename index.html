@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Study Guides</title>
-<meta name="theme-color" content="#23366b">
+<meta name="theme-color" content="#1b5e4b">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
@@ -12,14 +12,9 @@
 <body>
 <header>
   <a href="./" class="logo"><img src="icon.svg" alt="" width="34" height="34">Study Guides</a>
-  <button id="adminBtn" class="btn alt small" type="button">Admin</button>
-</header>
+  </header>
 <main>
   <h1>Study guides</h1>
-  <div class="bar" id="adminTools" hidden>
-    <button id="uploadBtn" class="btn" type="button">Upload guide</button>
-    <button id="settingsBtn" class="btn alt" type="button">Settings</button>
-  </div>
   <div class="bar"><input id="search" class="grow" type="search" placeholder="Search guides" aria-label="Search guides"></div>
   <div class="chips" id="chips"></div>
   <div class="guides" id="list"></div>
@@ -31,26 +26,6 @@
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<dialog id="uploadDlg"><form id="uploadForm" autocomplete="off">
-  <h2>Upload guide</h2>
-  <label for="gTitle">Title</label><input id="gTitle" required>
-  <label for="gSubject">Subject</label><input id="gSubject" placeholder="Biology" required list="subjects">
-  <datalist id="subjects"></datalist>
-  <label for="gDesc">Description</label><textarea id="gDesc" rows="3"></textarea>
-  <label for="gFile">File (PDF, Word, image, zip; up to 40 MB)</label><input id="gFile" type="file" required>
-  <p class="err" id="uploadErr" role="alert"></p>
-  <div class="row-btns"><button class="btn grow" id="uploadSave">Upload</button><button class="btn alt" type="button" data-close>Cancel</button></div>
-</form></dialog>
-
-<dialog id="settingsDlg"><form id="settingsForm" autocomplete="off">
-  <h2>Settings</h2>
-  <p class="mut">Uploads are saved by committing to your GitHub repo. Make a fine-grained token for this one repo with <b>Contents: Read and write</b>.</p>
-  <label for="repo">Repository</label><input id="repo" placeholder="your-username/study-guides" spellcheck="false">
-  <label for="token">GitHub token</label><input id="token" type="password" placeholder="github_pat_..." spellcheck="false">
-  <label class="check"><input type="checkbox" id="remember"> Remember token on this device</label>
-  <p class="err" id="settingsErr" role="alert"></p>
-  <div class="row-btns"><button class="btn grow">Save</button><button class="btn alt" type="button" id="forget">Sign out</button><button class="btn alt" type="button" data-close>Cancel</button></div>
-</form></dialog>
 <script src="app.js"></script>
 </body>
 </html>

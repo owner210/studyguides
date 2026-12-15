@@ -1,15 +1,16 @@
 # Study Guides
 
-A static site for sharing study guides. Visitors search, filter by subject and download. You upload from the page. No build step.
+A static site that lists every file in the `guides/` folder of your repo, so people can search and download them. No build step, no admin page.
 
 ## Setup (one time)
-1. Create a GitHub repo (for example `study-guides`) and upload every file from this folder.
+1. Create a GitHub repo and upload everything from this folder.
 2. Turn on GitHub Pages: **Settings, Pages, Deploy from a branch, main / root**.
-3. Make a token: **Settings, Developer settings, Fine-grained tokens, Generate new token**. Choose **Only select repositories**, pick this repo, and set **Contents: Read and write**.
-4. Open your site, click **Admin**, confirm the repo name, paste the token and save.
 
-## Uploading
-Click **Upload guide**, fill in the title, subject and description, and choose the file. It is committed to `guides/` and listed in `guides.json`. Visitors see it after GitHub Pages redeploys (usually under a minute). Files can be up to 40 MB.
+## Adding study guides
+1. Open your repo on github.com, click **Add file, Upload files**.
+2. Drag your files into the `guides` folder (open `guides` first, then upload) and **Commit changes**.
+3. To group guides by subject, drag a whole folder in. A folder named `Biology` inside `guides` becomes a Biology filter. Files directly in `guides` are listed under General.
 
-## Security
-Only someone with your token can upload or delete. The token stays in your browser and is never put in the code. Everything in `guides/` is public, so don't upload anything private.
+The page title for each guide comes from the file name, so `cell-biology-notes.pdf` shows as "cell biology notes". It updates about a minute after you commit. Uploads through the GitHub website are limited to 25 MB per file.
+
+Everything in `guides/` is public.
