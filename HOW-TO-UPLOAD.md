@@ -1,8 +1,5 @@
 # How to upload study guides
 
-Put this file at the top level of the repo (not inside `guides/`) so it never shows up on the site.
-
-The site lists every file inside the `guides/` folder automatically. There is nothing to edit and no admin page. You just add files to that folder.
 
 ## Add a guide
 
