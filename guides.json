@@ -1,1 +1,21 @@
-{"guides":[]}
+{
+  "classes": [
+    {
+      "name": "Theology 11",
+      "folder": "theology-11",
+      "guides": [
+        { "title": "Unit 1", "file": "unit-1.md" }
+      ]
+    },
+    { "name": "", "folder": "", "guides": [] },
+    { "name": "", "folder": "", "guides": [] },
+    { "name": "", "folder": "", "guides": [] },
+    { "name": "", "folder": "", "guides": [] },
+    { "name": "", "folder": "", "guides": [] },
+    { "name": "", "folder": "", "guides": [] },
+    { "name": "", "folder": "", "guides": [] },
+    { "name": "", "folder": "", "guides": [] },
+    { "name": "", "folder": "", "guides": [] },
+    { "name": "", "folder": "", "guides": [] }
+  ]
+}
